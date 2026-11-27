@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rishabh Singh Rajput</h1>
+<h1 align="center">Hi 👋, I'm Rishabh Singh</h1>
 <h3 align="center">B.Tech CS (Final Year) | Python & Flask Developer from Lucknow, India</h3>
 
 <img align="right" alt="coding" width="400" src="https://github.com/user-attachments/assets/386ed557-6c02-4383-b337-35267ecf54dc" style="border-radius: 15px;">
@@ -18,7 +18,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/rishabh-singh-rajput-8692a0334" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Rishabh Singh Rajput on LinkedIn" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/rishabh-singh-rajput-8692a0334" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Rishabh Singh on LinkedIn" height="30" width="40" /></a>
 <a href="https://instagram.com/_rishabh_singh011" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_rishabh_singh011" height="30" width="40" /></a>
 </p>
 
