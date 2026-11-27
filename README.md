@@ -3,7 +3,7 @@
 
 <img align="right" alt="coding" width="400" src="https://github.com/user-attachments/assets/386ed557-6c02-4383-b337-35267ecf54dc" style="border-radius: 15px;">
 
-- 🔭 I'm currently working on **rebuilding legacy desktop apps as modern cross-platform web apps** (Flask + SQLite) and **automating Hindi YouTube channels**
+- 🔭 I'm currently working on **rebuilding legacy desktop apps as modern cross-platform web apps** (Flask + SQLite)
 - 🌱 I'm currently learning **AI agents & automation**
 - 📫 How to reach me **rishabhsingh4630@gmail.com**
 - ⚡ Fun fact **I am funny 😛**
@@ -14,7 +14,6 @@
 - **[Ticket Booking Platform](https://github.com/rishabh4630/Ticket-Booking-Platform)** — a VB.NET + Oracle transport booking system rebuilt as a Flask web app. 18 states, 28 cities, 42 routes. [Live demo](https://rishabh4630.github.io/Ticket-Booking-Platform/)
 - **[Live Meeting](https://github.com/rishabh4630/Live-Meeting-In-Asp)** — an ASP.NET meeting app rebuilt as Flask + SQLite, hosted on Render with PostgreSQL and Jitsi video rooms. [Live app](https://live-meeting-021p.onrender.com/)
 - **BookBridge** — research paper on an AI-powered academic book marketplace for affordable, trusted and sustainable book reuse
-- **YouTube automation** — I run four Hindi YouTube channels (Thahaka Toons, Aadhi Raat Ki Kahani, Tech Ki Duniya, GTA 6 Hindi) with fully automated daily video production
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
